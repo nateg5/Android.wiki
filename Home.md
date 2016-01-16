@@ -15,6 +15,7 @@
 * Create auto increase/decrease framework
 * Create HIIT timer
 * Create instagram account and link from app
+* Create app launcher icon
 
 #Andriod Asset Studio
 
