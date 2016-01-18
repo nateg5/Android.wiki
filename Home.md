@@ -3,11 +3,11 @@
 ##TODO
 
 * Add stats tracker
-* Add backup/restore
 * Add 1% auto increase and remove Increment Sets setting
 * Add random bible versus
 * Add Help/About
 * Re-save launcher icon images at higher quality
+* Add section line separators on home screen
 
 ##Complete
 
@@ -17,6 +17,7 @@
 * Create HIIT timer
 * Create instagram account and link from app
 * Create app launcher icon
+* Add backup/restore
 
 #Andriod Asset Studio
 
