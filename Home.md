@@ -7,6 +7,7 @@
 * Add 1% auto increase and remove Increment Sets setting
 * Add random bible versus
 * Add Help/About
+* Re-save launcher icon images at higher quality
 
 ##Complete
 
