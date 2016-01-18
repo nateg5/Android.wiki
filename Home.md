@@ -8,6 +8,7 @@
 * Add Help/About
 * Re-save launcher icon images at higher quality
 * Reduce APK size, remove unused images
+* Rework shared preferences defaults
 
 ##Complete
 
