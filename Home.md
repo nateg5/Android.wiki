@@ -23,13 +23,12 @@
 
 ##TODO
 
-* Update links in html pages to go back to nateg5
-
 ##Complete
 
 * Fork repo
 * Create gh-pages branch
 * Update README link to use nateg5
+* Update links in html pages to go back to nateg5
 
 #Notes
 
