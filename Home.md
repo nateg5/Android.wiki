@@ -7,7 +7,6 @@
 * Add random bible versus
 * Add Help/About
 * Re-save launcher icon images at higher quality
-* Add section line separators on home screen
 * Reduce APK size, remove unused images
 
 ##Complete
@@ -19,6 +18,7 @@
 * Create instagram account and link from app
 * Create app launcher icon
 * Add backup/restore
+* Add section line separators on home screen
 
 #Andriod Asset Studio
 
