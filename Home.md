@@ -31,7 +31,7 @@
 
 #Notes
 
-#Android Commands
+##Android Commands
 
 Execute these commands from
 
