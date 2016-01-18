@@ -8,6 +8,7 @@
 * Add Help/About
 * Re-save launcher icon images at higher quality
 * Add section line separators on home screen
+* Reduce APK size, remove unused images
 
 ##Complete
 
