@@ -28,3 +28,23 @@
 * Fork repo
 * Create gh-pages branch
 * Update README link to use nateg5
+
+#Notes
+
+#Android Commands
+
+Execute these commands from
+
+    C:\Users\<username>\AppData\Local\Android\sdk\tools
+
+###List Android Targets
+
+    android list targets
+
+###Create AVD
+
+    android create avd -n <avd name> -t <target id> -s <skin name> -c <size in MB>M -a
+
+###Create AVD Help
+
+    android create avd -h
