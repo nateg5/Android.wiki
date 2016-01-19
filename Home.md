@@ -8,7 +8,6 @@
 * Add Help/About
 * Re-save launcher icon images at higher quality
 * Reduce APK size, remove unused images
-* Refactor package name to com.rgf.rippedgiantfitness
 
 ##Complete
 
@@ -21,6 +20,7 @@
 * Add backup/restore
 * Add section line separators on home screen
 * Rework shared preferences defaults
+* Refactor package name to com.rgf.rippedgiantfitness
 
 #Andriod Asset Studio
 
