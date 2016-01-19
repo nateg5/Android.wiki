@@ -6,8 +6,6 @@
 * Add 1% auto increase and remove Increment Sets setting
 * Add random bible versus
 * Add Help/About
-* Re-save launcher icon images at higher quality
-* Reduce APK size, remove unused images
 
 ##Complete
 
@@ -21,6 +19,8 @@
 * Add section line separators on home screen
 * Rework shared preferences defaults
 * Refactor package name to com.rgf.rippedgiantfitness
+* Re-save launcher icon images at higher quality
+* Reduce APK size, remove unused images
 
 #Andriod Asset Studio
 
