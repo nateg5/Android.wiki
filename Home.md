@@ -7,6 +7,7 @@
 * Add random bible versus
 * Add Help/About
 * Fix HIIT timer beep bug on go end
+* Add HIT default program with 5 warmups and 1 set
 
 ##Complete
 
