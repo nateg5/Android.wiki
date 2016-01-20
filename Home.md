@@ -3,7 +3,7 @@
 ##TODO
 
 * Add stats tracker
-* Add 1% auto increase and remove Increment Sets setting
+* Remove unused Increment Sets setting
 * Add random bible versus
 * Add Help/About
 * Fix HIIT timer beep bug on go end
@@ -23,6 +23,7 @@
 * Refactor package name to com.rgf.rippedgiantfitness
 * Re-save launcher icon images at higher quality
 * Reduce APK size, remove unused images
+* Add 1% auto increase and 10% auto decrease based on volume
 
 #Andriod Asset Studio
 
