@@ -53,3 +53,9 @@ Execute these commands from
 ###Create AVD Help
 
     android create avd -h
+
+###Use Hardware Keyboard
+
+Add to C:\Users\<username>\.android\avd\<avd name>.avd\config.ini
+
+    hw.keyboard=yes
