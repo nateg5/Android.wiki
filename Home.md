@@ -6,6 +6,7 @@
 * Add 1% auto increase and remove Increment Sets setting
 * Add random bible versus
 * Add Help/About
+* Fix HIIT timer beep bug on go end
 
 ##Complete
 
