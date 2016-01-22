@@ -6,6 +6,7 @@
 * Add random bible versus
 * Add Help/About
 * Add support for kgs labels instead of lbs
+* Update rest time for HIT default to 120 seconds
 
 ##Complete
 
