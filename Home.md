@@ -5,7 +5,6 @@
 * Add stats tracker
 * Add random bible versus
 * Add Help/About
-* Add HIT default program with 5 warmups and 1 set
 * Add support for kgs labels instead of lbs
 
 ##Complete
@@ -25,6 +24,7 @@
 * Add 1% auto increase and 10% auto decrease based on volume
 * Remove unused Increment Sets setting
 * Fix HIIT timer beep bug on go end
+* Add HIT default program with 5 warmups and 1 set
 
 #Andriod Asset Studio
 
