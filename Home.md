@@ -6,6 +6,7 @@
 * Add random bible versus
 * Add Help/About
 * Add HIT default program with 5 warmups and 1 set
+* Add support for kgs labels instead of lbs
 
 ##Complete
 
