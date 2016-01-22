@@ -5,7 +5,6 @@
 * Add stats tracker
 * Add random bible versus
 * Add Help/About
-* Fix HIIT timer beep bug on go end
 * Add HIT default program with 5 warmups and 1 set
 
 ##Complete
@@ -24,6 +23,7 @@
 * Reduce APK size, remove unused images
 * Add 1% auto increase and 10% auto decrease based on volume
 * Remove unused Increment Sets setting
+* Fix HIIT timer beep bug on go end
 
 #Andriod Asset Studio
 
