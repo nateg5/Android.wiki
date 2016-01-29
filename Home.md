@@ -8,6 +8,7 @@
 * Add support for kgs labels instead of lbs
 * Update rest time for HIT default to 120 seconds
 * Add copy to menu
+* Change Hypertrophy and Strength to 10x10 and 5x5, also remove Abs from the defaults
 
 ##Complete
 
