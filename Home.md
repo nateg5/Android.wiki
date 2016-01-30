@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Add stats tracker
 * Add random bible versus
 * Add Help/About
 * Add support for kgs labels instead of lbs
@@ -28,6 +27,7 @@
 * Remove unused Increment Sets setting
 * Fix HIIT timer beep bug on go end
 * Add HIT default program with 5 warmups and 1 set
+* Add measurements tracker
 
 #Andriod Asset Studio
 
