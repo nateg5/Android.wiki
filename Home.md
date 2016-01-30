@@ -5,9 +5,7 @@
 * Add random bible versus
 * Add Help/About
 * Add support for kgs labels instead of lbs
-* Update rest time for HIT default to 120 seconds
 * Add copy to menu
-* Change Hypertrophy and Strength to 10x10 and 5x5, also remove Abs from the defaults
 
 ##Complete
 
@@ -28,6 +26,8 @@
 * Fix HIIT timer beep bug on go end
 * Add HIT default program with 5 warmups and 1 set
 * Add measurements tracker
+* Update rest time for HIT default to 120 seconds
+* Change Hypertrophy and Strength to 10x10 and 5x5, also remove Abs from the defaults
 
 #Andriod Asset Studio
 
