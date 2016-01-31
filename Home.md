@@ -3,7 +3,6 @@
 ##TODO
 
 * Add random bible versus
-* Add Help/About
 * Add support for kgs labels instead of lbs
 * Add copy to menu
 * Add myfitnesspal button
@@ -29,6 +28,7 @@
 * Add measurements tracker
 * Update rest time for HIT default to 120 seconds
 * Change Hypertrophy and Strength to 10x10 and 5x5, also remove Abs from the defaults
+* Add Help
 
 #Andriod Asset Studio
 
