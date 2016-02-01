@@ -6,6 +6,7 @@
 * Add support for kgs labels instead of lbs
 * Add copy to menu
 * Add myfitnesspal button
+* Enabled decimal places for measurement entries
 
 ##Complete
 
