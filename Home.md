@@ -5,6 +5,7 @@
 * Add random bible versus
 * Add support for kgs labels instead of lbs
 * Add copy to menu
+* Other possible settings, decrement %, increment %
 
 ##Complete
 
