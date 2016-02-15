@@ -4,7 +4,6 @@
 
 * Add random bible versus
 * Add copy to menu
-* Update workout screen title
 
 ##Complete
 
@@ -32,6 +31,7 @@
 * Enabled decimal places for measurement entries
 * Add support for kgs labels instead of lbs
 * Other possible settings, decrement %, increment %
+* Update workout screen title
 
 #Andriod Asset Studio
 
