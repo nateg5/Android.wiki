@@ -3,9 +3,7 @@
 ##TODO
 
 * Add random bible versus
-* Add support for kgs labels instead of lbs
 * Add copy to menu
-* Other possible settings, decrement %, increment %
 * Update measurement screen title
 
 ##Complete
@@ -32,6 +30,8 @@
 * Add Help
 * Add myfitnesspal button
 * Enabled decimal places for measurement entries
+* Add support for kgs labels instead of lbs
+* Other possible settings, decrement %, increment %
 
 #Andriod Asset Studio
 
