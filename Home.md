@@ -4,7 +4,7 @@
 
 * Add random bible versus
 * Add copy to menu
-* Update measurement screen title
+* Update workout screen title
 
 ##Complete
 
