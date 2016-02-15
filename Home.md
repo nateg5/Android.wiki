@@ -4,6 +4,7 @@
 
 * Add random bible versus
 * Add copy to menu
+* Add settings text to help screen
 
 ##Complete
 
