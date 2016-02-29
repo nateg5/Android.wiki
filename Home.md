@@ -4,7 +4,6 @@
 
 * Add random bible versus
 * Add copy to menu
-* Add settings text to help screen
 * Maybe create history chart of measurements
 * Maybe record history of completed volume and add charting
 
@@ -35,6 +34,7 @@
 * Add support for kgs labels instead of lbs
 * Other possible settings, decrement %, increment %
 * Update workout screen title
+* Add settings text to help screen
 
 #Andriod Asset Studio
 
