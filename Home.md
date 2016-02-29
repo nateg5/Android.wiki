@@ -5,6 +5,8 @@
 * Add random bible versus
 * Add copy to menu
 * Add settings text to help screen
+* Maybe create history chart of measurements
+* Maybe record history of completed volume and add charting
 
 ##Complete
 
