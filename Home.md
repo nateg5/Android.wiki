@@ -12,6 +12,7 @@
 * Add copy to menu
 * Maybe create history chart of measurements
 * Maybe record history of completed volume and add charting
+* Add a link to rate the app
 
 ##Complete
 
