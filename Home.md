@@ -2,13 +2,6 @@
 
 ##TODO
 
-* Add random bible versus
-    * 1 Corinthians 9:26-27 (NASB) 
-        * Therefore I run in such a way, as not without aim; I box in such a way, as not beating the air; but I discipline my body and make it my slave, so that, after I have preached to others, I myself will not be disqualified.
-    * 1 Corinthians 6:19-20 (NASB)
-        * Or do you not know that your body is a temple of the Holy Spirit who is in you, whom you have from God, and that you are not your own? For you have been bought with a price: therefore glorify God in your body.
-    * 1 Corinthians 3:16-17 (NASB)
-        * Do you not know that you are a temple of God and that the Spirit of God dwells in you? If any man destroys the temple of God, God will destroy him, for the temple of God is holy, and that is what you are.
 * Add copy to menu
 * Maybe create history chart of measurements
 * Maybe record history of completed volume and add charting
@@ -42,6 +35,13 @@
 * Other possible settings, decrement %, increment %
 * Update workout screen title
 * Add settings text to help screen
+* Add random bible versus
+    * 1 Corinthians 9:26-27 (NASB) 
+        * Therefore I run in such a way, as not without aim; I box in such a way, as not beating the air; but I discipline my body and make it my slave, so that, after I have preached to others, I myself will not be disqualified.
+    * 1 Corinthians 6:19-20 (NASB)
+        * Or do you not know that your body is a temple of the Holy Spirit who is in you, whom you have from God, and that you are not your own? For you have been bought with a price: therefore glorify God in your body.
+    * 1 Corinthians 3:16-17 (NASB)
+        * Do you not know that you are a temple of God and that the Spirit of God dwells in you? If any man destroys the temple of God, God will destroy him, for the temple of God is holy, and that is what you are.
 
 #Andriod Asset Studio
 
