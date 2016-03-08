@@ -2,8 +2,7 @@
 
 ##TODO
 
-* Maybe create history chart of measurements
-* Maybe record history of completed volume and add charting
+* Create and record workout history
 * Add a link to rate the app
 
 ##Complete
