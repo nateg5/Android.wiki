@@ -4,6 +4,7 @@
 
 * Create and record workout history
 * Add a link to rate the app
+* Remove display of current/failed volume
 
 ##Complete
 
