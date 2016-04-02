@@ -2,9 +2,10 @@
 
 ##TODO
 
-* Create and record workout history
+* Create and record workout history (most recent first)
 * Add a link to rate the app
 * Remove display of current/failed volume
+* Update measurements to list most recent first
 
 ##Complete
 
