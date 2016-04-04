@@ -2,6 +2,7 @@
 
 ##TODO
 
+* Update rate button and add amazon rate button (temporarily hide google button)
 
 ##Complete
 
