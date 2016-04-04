@@ -3,7 +3,6 @@
 ##TODO
 
 * Add a link to rate the app
-* Update measurements to list most recent first
 
 ##Complete
 
@@ -43,6 +42,7 @@
 * Add copy to menu
 * Create and record workout history (most recent first)
 * Remove display of current/failed volume
+* Update measurements to list most recent first
 
 #Andriod Asset Studio
 
