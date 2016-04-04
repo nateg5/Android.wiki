@@ -2,8 +2,6 @@
 
 ##TODO
 
-* Add a link to rate the app
-* Re-order default workouts
 
 ##Complete
 
@@ -44,6 +42,8 @@
 * Create and record workout history (most recent first)
 * Remove display of current/failed volume
 * Update measurements to list most recent first
+* Add a link to rate the app
+* Re-order default workouts
 
 #Andriod Asset Studio
 
