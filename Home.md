@@ -3,7 +3,6 @@
 ##TODO
 
 * Add a link to rate the app
-* Remove display of current/failed volume
 * Update measurements to list most recent first
 
 ##Complete
@@ -43,6 +42,7 @@
         * Do you not know that you are a temple of God and that the Spirit of God dwells in you? If any man destroys the temple of God, God will destroy him, for the temple of God is holy, and that is what you are.
 * Add copy to menu
 * Create and record workout history (most recent first)
+* Remove display of current/failed volume
 
 #Andriod Asset Studio
 
