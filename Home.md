@@ -2,8 +2,6 @@
 
 ##TODO
 
-* Update rate button and add amazon rate button (temporarily hide google button)
-
 ##Complete
 
 * Create shared preferences framwork
@@ -45,6 +43,7 @@
 * Update measurements to list most recent first
 * Add a link to rate the app
 * Re-order default workouts
+* Update rate button and add amazon rate button (temporarily hide google button)
 
 #Andriod Asset Studio
 
