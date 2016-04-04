@@ -3,6 +3,7 @@
 ##TODO
 
 * Add a link to rate the app
+* Re-order default workouts
 
 ##Complete
 
