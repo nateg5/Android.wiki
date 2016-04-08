@@ -2,6 +2,8 @@
 
 ##TODO
 
+* Add touch and hold help on workout screen for starting a workout
+
 ##Complete
 
 * Create shared preferences framwork
