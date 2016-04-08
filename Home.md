@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Add touch and hold help on workout screen for starting a workout
 
 ##Complete
 
@@ -46,6 +45,7 @@
 * Add a link to rate the app
 * Re-order default workouts
 * Update rate button and add amazon rate button (temporarily hide google button)
+* Add touch and hold help on workout screen for starting a workout
 
 #Andriod Asset Studio
 
