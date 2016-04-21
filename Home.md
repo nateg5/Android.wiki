@@ -2,6 +2,9 @@
 
 ##TODO
 
+* Update Help to be How To
+* Add How To for Workout activity
+* Add global setting for starting warm up percentage
 
 ##Complete
 
