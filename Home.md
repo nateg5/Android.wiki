@@ -2,8 +2,6 @@
 
 ##TODO
 
-* Update Help to be How To
-* Add How To for Workout activity
 * Add global setting for starting warm up percentage
 
 ##Complete
@@ -49,6 +47,8 @@
 * Re-order default workouts
 * Update rate button and add amazon rate button (temporarily hide google button)
 * Add touch and hold help on workout screen for starting a workout
+* Update Help to be How To
+* Add How To for Workout activity
 
 #Andriod Asset Studio
 
