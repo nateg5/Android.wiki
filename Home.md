@@ -3,6 +3,7 @@
 ##TODO
 
 * Update default implementation to be more consistent
+* Perform analyze action in android studio and make corrections
 
 ##Complete
 
