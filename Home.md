@@ -2,6 +2,7 @@
 
 ##TODO
 
+* Update default implementation to be more consistent
 
 ##Complete
 
