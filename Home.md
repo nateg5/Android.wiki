@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Test setting increment/decrement/warmup percentages at 0% and 200% to see if range validation is necessary
 
 ##Complete
 
@@ -50,6 +49,7 @@
 * Update Help to be How To
 * Add How To for Workout activity
 * Add global setting for starting warm up percentage
+* Test setting increment/decrement/warmup percentages at 0% and 200% to see if range validation is necessary
 
 #Andriod Asset Studio
 
