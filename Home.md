@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Update default implementation to be more consistent
 * Perform analyze action in android studio and make corrections
 
 ##Complete
@@ -52,6 +51,7 @@
 * Add How To for Workout activity
 * Add global setting for starting warm up percentage
 * Test setting increment/decrement/warmup percentages at 0% and 200% to see if range validation is necessary
+* Update default implementation to be more consistent
 
 #Andriod Asset Studio
 
