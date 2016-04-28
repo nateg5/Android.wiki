@@ -4,6 +4,7 @@
 
 * Perform analyze action in android studio and make corrections
 * Add green color to reps button
+* Check for new/edited weight being outside of the min/max weight
 
 ##Complete
 
