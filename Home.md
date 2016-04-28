@@ -3,6 +3,7 @@
 ##TODO
 
 * Perform analyze action in android studio and make corrections
+* Add green color to reps button
 
 ##Complete
 
