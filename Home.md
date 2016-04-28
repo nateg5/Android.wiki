@@ -55,6 +55,12 @@
 * Test setting increment/decrement/warmup percentages at 0% and 200% to see if range validation is necessary
 * Update default implementation to be more consistent
 
+##Release Checklist
+
+* Update release version
+* Update app store button
+* Update app store help
+
 #Andriod Asset Studio
 
 ##TODO
