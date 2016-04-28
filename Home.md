@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Perform analyze action in android studio and make corrections
 * Add green color to reps button
 * Check for new/edited weight being outside of the min/max weight
 
@@ -54,6 +53,7 @@
 * Add global setting for starting warm up percentage
 * Test setting increment/decrement/warmup percentages at 0% and 200% to see if range validation is necessary
 * Update default implementation to be more consistent
+* Perform analyze action in android studio and make corrections
 
 ##Release Checklist
 
