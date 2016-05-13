@@ -2,6 +2,7 @@
 
 ##TODO
 
+* Add ability to add a not at the end of the workout that is saved to the workout history
 
 ##Complete
 
