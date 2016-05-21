@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Add ability to add a not at the end of the workout that is saved to the workout history
 
 ##Complete
 
@@ -56,6 +55,7 @@
 * Add green color to reps button
 * Check for new/edited weight being outside of the min/max weight
 * Add range checking for exercise fields
+* Add ability to add a not at the end of the workout that is saved to the workout history
 
 ##Release Checklist
 
