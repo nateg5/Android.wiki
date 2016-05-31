@@ -2,6 +2,8 @@
 
 ##TODO
 
+* Add How To to home screen with very short high level instructions
+* Change wording in How To on workout screen to use the word "workout" less
 
 ##Complete
 
