@@ -4,6 +4,9 @@
 
 * Add How To to home screen with very short high level instructions
 * Change wording in How To on workout screen to use the word "workout" less
+* Add play/go icon to workouts screen to start a workout
+* Remove Start Workout option for workout options menu
+* Change Edit to Rename in option menu for programs, workouts, exercises and measurements
 
 ##Complete
 
