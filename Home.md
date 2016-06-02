@@ -2,11 +2,7 @@
 
 ##TODO
 
-* Add How To to home screen with very short high level instructions
-* Change wording in How To on workout screen to use the word "workout" less
-* Add play/go icon to workouts screen to start a workout
-* Remove Start Workout option for workout options menu
-* Change Edit to Rename in option menu for programs, workouts, exercises and measurements
+* Try to add play icon to how to and help messages instead of saying "start button"
 
 ##Complete
 
@@ -61,6 +57,11 @@
 * Check for new/edited weight being outside of the min/max weight
 * Add range checking for exercise fields
 * Add ability to add a not at the end of the workout that is saved to the workout history
+* Add How To to home screen with very short high level instructions
+* Change wording in How To on workout screen to use the word "workout" less
+* Add play/go icon to workouts screen to start a workout
+* Remove Start Workout option for workout options menu
+* Change Edit to Rename in option menu for programs, workouts, exercises and measurements
 
 ##Release Checklist
 
