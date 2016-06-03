@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Try to add play icon to how to and help messages instead of saying "start button"
 
 ##Complete
 
@@ -62,6 +61,7 @@
 * Add play/go icon to workouts screen to start a workout
 * Remove Start Workout option for workout options menu
 * Change Edit to Rename in option menu for programs, workouts, exercises and measurements
+* Try to add play icon to how to and help messages instead of saying "start button"
 
 ##Release Checklist
 
