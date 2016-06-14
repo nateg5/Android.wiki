@@ -2,6 +2,7 @@
 
 ##TODO
 
+* Fix 1 lb, 1 rep, failed workout bug
 
 ##Complete
 
