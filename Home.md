@@ -3,6 +3,7 @@
 ##TODO
 
 * Fix 1 lb, 1 rep, failed workout bug
+* Add Free Weight/Body Weight when creating exercise. Free Weight will configure weight per set. Body Weight will configure reps per set. Need to also support this in Workout and History.
 
 ##Complete
 
