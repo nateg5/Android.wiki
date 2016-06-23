@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Fix 1 lb, 1 rep, failed workout bug
 * Add Free Weight/Body Weight when creating exercise. Free Weight will configure weight per set. Body Weight will configure reps per set. Need to also support this in Workout and History.
 
 ##Complete
@@ -64,6 +63,7 @@
 * Remove Start Workout option for workout options menu
 * Change Edit to Rename in option menu for programs, workouts, exercises and measurements
 * Try to add play icon to how to and help messages instead of saying "start button"
+* Fix 1 lb, 1 rep, failed workout bug
 
 ##Release Checklist
 
