@@ -3,6 +3,7 @@
 ##TODO
 
 * Add Free Weight/Body Weight when creating exercise. Free Weight will configure weight per set. Body Weight will configure reps per set. Need to also support this in Workout and History.
+* Comment out MyFitnessPal link
 
 ##Complete
 
