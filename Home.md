@@ -5,6 +5,7 @@
 * Comment out MyFitnessPal link
 * Update failed volume to be success volume for accurate PR calculations
 * When creating a program/workout/exercise, automatically enter that item on create
+* Update workouts and exercises titles
 
 ##Complete
 
