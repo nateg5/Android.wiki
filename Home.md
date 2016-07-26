@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Add Free Weight/Body Weight when creating exercise. Free Weight will configure weight per set. Body Weight will configure reps per set. Need to also support this in Workout and History.
 * Comment out MyFitnessPal link
 * Update failed volume to be success volume for accurate PR calculations
 * When creating a program/workout/exercise, automatically enter that item on create
@@ -67,6 +66,7 @@
 * Change Edit to Rename in option menu for programs, workouts, exercises and measurements
 * Try to add play icon to how to and help messages instead of saying "start button"
 * Fix 1 lb, 1 rep, failed workout bug
+* Add Free Weight/Body Weight when creating exercise. Free Weight will configure weight per set. Body Weight will configure reps per set. Need to also support this in Workout and History.
 
 ##Release Checklist
 
