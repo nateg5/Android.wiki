@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Update failed volume to be success volume for accurate PR calculations
 
 ##Complete
 
@@ -68,6 +67,7 @@
 * Comment out MyFitnessPal link
 * When creating a program/workout/exercise, automatically enter that item on create
 * Update workouts and exercises titles
+* Update failed volume to be success volume for accurate PR calculations
 
 ##Release Checklist
 
