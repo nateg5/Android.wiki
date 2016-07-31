@@ -2,6 +2,7 @@
 
 ##TODO
 
+* Fix reps bug on body weight workout
 
 ##Complete
 
