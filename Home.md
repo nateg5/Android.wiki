@@ -1,7 +1,8 @@
-#Ripped Giant Fitness
+#All Form Fitness
 
 ##TODO
 
+* Remove My Fitness Pal from help
 
 ##Complete
 
