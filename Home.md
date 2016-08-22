@@ -2,7 +2,6 @@
 
 ##TODO
 
-* Remove My Fitness Pal from help
 
 ##Complete
 
@@ -70,6 +69,7 @@
 * Update workouts and exercises titles
 * Update failed volume to be success volume for accurate PR calculations
 * Fix reps bug on body weight workout
+* Remove My Fitness Pal from help
 
 ##Release Checklist
 
