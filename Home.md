@@ -2,6 +2,8 @@
 
 ##TODO
 
+* Finalize logo
+* In defaults, change military press to overhead press
 
 ##Complete
 
