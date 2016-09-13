@@ -3,7 +3,6 @@
 ##TODO
 
 * Finalize logo
-* In defaults, change military press to overhead press
 
 ##Complete
 
@@ -72,6 +71,7 @@
 * Update failed volume to be success volume for accurate PR calculations
 * Fix reps bug on body weight workout
 * Remove My Fitness Pal from help
+* In defaults, change military press to overhead press
 
 ##Release Checklist
 
