@@ -76,6 +76,7 @@
 ##Release Checklist
 
 * Update release version
+* Update android version code
 * Update app store button
 * Update app store help
 
