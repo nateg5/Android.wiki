@@ -2,7 +2,8 @@
 
 ##TODO
 
-* Finalize logo
+* Update default programs to just be bodyweight and freeweight programs, freeweight should be 4 wu and 6 sets, default warmup percentage should be 20
+* Update description and bullets on amazon appstore
 
 ##Complete
 
@@ -72,6 +73,7 @@
 * Fix reps bug on body weight workout
 * Remove My Fitness Pal from help
 * In defaults, change military press to overhead press
+* Finalize logo
 
 ##Release Checklist
 
