@@ -2,9 +2,6 @@
 
 ##TODO
 
-* Update amazon screen shots
-* Fix rate on amazon button
-* Add blue padding to amazon icons
 
 ##Complete
 
@@ -78,6 +75,9 @@
 * Update default programs to just be bodyweight and freeweight programs, freeweight should be 4 wu and 6 sets, default warmup percentage should be 20
 * Fix warm-up calculations
 * Update description and bullets on amazon appstore
+* Update amazon screen shots
+* Fix rate on amazon button
+* Add blue padding to amazon icons
 
 ##Release Checklist
 
