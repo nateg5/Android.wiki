@@ -1,6 +1,6 @@
-#All Form Fitness
+# All Form Fitness
 
-##TODO
+## TODO
 
 * Change default decrease percentage to 20%
 * Improve performance time when finishing a workout
