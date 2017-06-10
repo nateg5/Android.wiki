@@ -2,6 +2,10 @@
 
 ##TODO
 
+* Change default decrease percentage to 20%
+* Improve performance time when finishing a workout
+* Update default programs to included more exercises and few sets per exercise
+* Add notes preview to the history page
 
 ##Complete
 
