@@ -7,7 +7,7 @@
 * Update default programs to included more exercises and few sets per exercise
 * Add notes preview to the history page
 
-##Complete
+## Complete
 
 * Create shared preferences framwork
 * Create program tracker
@@ -83,65 +83,65 @@
 * Fix rate on amazon button
 * Add blue padding to amazon icons
 
-##Release Checklist
+## Release Checklist
 
 * Update release version
 * Update android version code
 * Update app store button
 * Update app store help
 
-#Andriod Asset Studio
+# Andriod Asset Studio
 
-##TODO
+## TODO
 
-##Complete
+## Complete
 
 * Fork repo
 * Create gh-pages branch
 * Update README link to use nateg5
 * Update links in html pages to go back to nateg5
 
-#Notes
+# Notes
 
-##Android Commands
+## Android Commands
 
 Execute these commands from
 
     C:\Users\<username>\AppData\Local\Android\sdk\tools
 
-###List Android Targets
+### List Android Targets
 
     android list targets
 
-###Create AVD
+### Create AVD
 
     android create avd -n <avd name> -t <target id> -s <skin name> -c <size in MB>M -a
 
-###Create AVD Help
+### Create AVD Help
 
     android create avd -h
 
-###Use Hardware Keyboard
+### Use Hardware Keyboard
 
 Add to C:\Users\<username>\.android\avd\<avd name>.avd\config.ini
 
     hw.keyboard=yes
 
-#Amazon
+# Amazon
 
-##Description
+## Description
 
-###Original
+### Original
 
 The best app for making progress towards gaining strength, gaining muscle and losing fat! All Form Fitness works great for people that are new to fitness and those that have years of experience. You can customize the app for the type of workouts you prefer. The app automatically tracks your workouts and increases your weight and reps on exercises as you get stronger. You can also track your body measurements and use the HIIT Timer for cardio. If you have any suggestions for improving the app please leave a review when rating the app. Written reviews will be used to add app features requested by users.
 
-###New
+### New
 
 Auto-regulated linear progression is what makes All Form Fitness the best app for building muscle, gaining strength and losing fat. The app will automatically increase or decrease the weight you lift based on the number of set and reps you complete. This auto-regulation will ensure you make consistent and continual progress towards your goals without the risk of over-training or frustration of hitting plateaus. Combine this with the ability to create customized programs and you have the number one app for reaching your goals. All Form Fitness also gives the athlete the options to program free weight or body weight exercises, track your workout history, track your body measurements and has a convenient HIIT Timer for cardio. If you have any suggestions for improving the app please leave a review when rating the app. Written reviews will be used to add app features requested by users.
 
-##Bullets
+## Bullets
 
-###Original
+### Original
 
 * Custom programs
 * Auto-regulated linear progression
@@ -150,7 +150,7 @@ Auto-regulated linear progression is what makes All Form Fitness the best app fo
 * Workout history
 * Body measurement tracking
 
-###New
+### New
 
 * Auto-regulated linear progression
 * Custom programs
