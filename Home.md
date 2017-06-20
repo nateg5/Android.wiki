@@ -105,27 +105,11 @@
 
 ## Android Commands
 
-Execute these commands from
-
-    C:\Users\<username>\AppData\Local\Android\sdk\tools
-
-### List Android Targets
-
-    android list targets
-
-### Create AVD
-
-    android create avd -n <avd name> -t <target id> -s <skin name> -c <size in MB>M -a
-
-### Create AVD Help
-
-    android create avd -h
-
-### Use Hardware Keyboard
-
-Add to C:\Users\<username>\.android\avd\<avd name>.avd\config.ini
-
-    hw.keyboard=yes
+To fix the 300 second timeout waiting for the AVD, run the following commands from C:\Users\<username>\AppData\Local\Android\sdk\platform-tools
+    
+    adb kill-server
+    adb forward --remove-all
+    adb start-server
 
 # Amazon
 
