@@ -105,7 +105,7 @@
 
 ## Android Commands
 
-To fix the 300 second timeout waiting for the AVD, run the following commands from C:\Users\<username>\AppData\Local\Android\sdk\platform-tools
+If the app gets the 300 second timeout waiting for the AVD error then run the following commands from C:\Users\<username>\AppData\Local\Android\sdk\platform-tools after clicking run and while it is waiting.
     
     adb kill-server
     adb forward --remove-all
