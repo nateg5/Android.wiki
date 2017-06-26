@@ -109,7 +109,6 @@ If the app gets the 300 second timeout waiting for the AVD error then run the fo
     
     adb kill-server
     adb forward --remove-all
-    adb start-server
 
 # Amazon
 
