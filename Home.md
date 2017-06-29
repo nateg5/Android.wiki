@@ -3,6 +3,7 @@
 ## TODO
 
 * Update default programs to included more exercises and few sets per exercise
+* Add splash screen
 
 ## Complete
 
