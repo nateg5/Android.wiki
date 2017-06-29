@@ -2,7 +2,6 @@
 
 ## TODO
 
-* Update default programs to included more exercises and few sets per exercise
 * Add splash screen
 
 ## Complete
@@ -83,6 +82,7 @@
 * Change default decrease percentage to 20%
 * Improve performance time when finishing a workout
 * Add notes preview to the history page
+* Update default programs to included more exercises and few sets per exercise
 
 ## Release Checklist
 
