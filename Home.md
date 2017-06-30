@@ -2,7 +2,7 @@
 
 ## TODO
 
-* Add splash screen
+* Improve startup time
 
 ## Complete
 
@@ -83,6 +83,7 @@
 * Improve performance time when finishing a workout
 * Add notes preview to the history page
 * Update default programs to included more exercises and few sets per exercise
+* Add splash screen
 
 ## Release Checklist
 
