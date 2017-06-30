@@ -2,7 +2,6 @@
 
 ## TODO
 
-* Improve startup time
 
 ## Complete
 
@@ -84,6 +83,7 @@
 * Add notes preview to the history page
 * Update default programs to included more exercises and few sets per exercise
 * Add splash screen
+* Improve startup time
 
 ## Release Checklist
 
