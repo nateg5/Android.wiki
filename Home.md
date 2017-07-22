@@ -2,6 +2,7 @@
 
 ## TODO
 
+* Make media volume the default
 
 ## Complete
 
