@@ -3,6 +3,7 @@
 ## TODO
 
 * Make media volume the default
+* Add configurable tempo timer
 
 ## Complete
 
@@ -112,6 +113,8 @@ If the app gets the 300 second timeout waiting for the AVD error then run the fo
     
     adb kill-server
     adb forward --remove-all
+
+Another solution is that once the AVD has started, you can just kill abd.exe in task manager and then restart the app. When the app restarts it will see the running AVD and connect to it.
 
 # Amazon
 
