@@ -5,6 +5,7 @@
 * Make media volume the default
 * Add configurable tempo timer
 * Improve backup performance speed
+* Improve create program speed
 
 ## Complete
 
