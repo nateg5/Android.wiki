@@ -2,10 +2,6 @@
 
 ## TODO
 
-* Make media volume the default
-* Add configurable tempo timer
-* Improve backup performance speed
-* Improve create exercise speed
 
 ## Complete
 
@@ -88,6 +84,10 @@
 * Update default programs to included more exercises and few sets per exercise
 * Add splash screen
 * Improve startup time
+* Make media volume the default
+* Add configurable tempo timer
+* Improve backup performance speed
+* Improve create exercise speed
 
 ## Release Checklist
 
