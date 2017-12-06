@@ -2,6 +2,7 @@
 
 ## TODO
 
+* Add setting to keep screen on
 
 ## Complete
 
