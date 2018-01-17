@@ -3,6 +3,7 @@
 ## TODO
 
 * Add setting to keep screen on
+* Remove Instagram
 
 ## Complete
 
