@@ -2,8 +2,6 @@
 
 ## TODO
 
-* Add setting to keep screen on
-* Remove Instagram
 
 ## Complete
 
@@ -90,6 +88,8 @@
 * Add configurable tempo timer
 * Improve backup performance speed
 * Improve create exercise speed
+* Add setting to keep screen on
+* Remove Instagram
 
 ## Release Checklist
 
